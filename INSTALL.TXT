@@ -1,0 +1,5 @@
+# Installation Instructions
+
+1. Install this package from Dashboard > Extend > Add Functionality.
+2. If upgrading from Tallacmans Background Image, install this package and existing block instances will migrate automatically.
+3. Existing block instances and their settings are preserved automatically.
