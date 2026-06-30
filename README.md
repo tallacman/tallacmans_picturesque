@@ -1,4 +1,4 @@
-# tallacmans_picturesque
+# tallacmans picturesque
 
 A Concrete CMS package that adds a full-screen background image block with an optional color overlay.
 
